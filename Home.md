@@ -58,3 +58,7 @@ If you are using [softres.it](https://softres.it/), you can export softres infor
 Run `/rdk softres`, copy and paste your data in the edit box and click `Import and override`. This import window will display how many softres has been found, the last time you did an import and how many softres was imported.
 
 ![rdk_import_tmb_prios](https://github.com/ryp-erl/assets/blob/main/Raiduku/rdk_import_tmb_prios.gif?raw=true)
+
+## Export
+
+You can export the loot attribution history by running `/rdk export`. Select on or multiple dates to display the complete history in CSV that you can then copy and paste on [thatsmybis.com](https://thatsmybis.com/).
