@@ -12,7 +12,7 @@ Running `/rdk config` allows you to change the `Recycler` by choosing one player
 
 ## Additional Window
 
-When looting a boss or linking a item in your bag that you can trade, a new window is displayed. You can drag it, move it around. You can also close it and completely ignore if you don't want to use it in a particular case. Again, this addon is designed to not be intrusive and break everything when you want to ignore it. And when you attribute manually, it will ask you if you want to log the attribution to be exported later for [TMB](https://thatsmybis.com).
+When looting a boss or linking a item in your bag that you can trade, a new window is displayed. You can drag it, move it around. You can also close it and completely ignore if you don't want to use it in a particular case. Again, this addon is designed to not be intrusive and break everything when you want to ignore it. And when you attribute manually, it will ask you if you want to log the attribution to be exported later for [thatsmybis.com](https://thatsmybis.com/).
 
 ## Attribute Now or Later
 
