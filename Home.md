@@ -37,7 +37,7 @@ And now you can click on `Award loot` to automatically attribute the loot to the
 
 ## Prios
 
-If you are using TMB, you can export prios information and this addon will support to export types: Prios and TMB Tooltips.
+If you are using [thatsmybis.com](https://thatsmybis.com/), you can export prios information and this addon will support to export types: Prios and TMB Tooltips.
 
 Run `/rdk prios`, copy and paste your data in the edit box and click `Import and override`. This import window will display how many prios has been found, the last time you did an import and how many prios was imported.
 
@@ -53,7 +53,7 @@ You can simply click on `Award Prio` to attribute the item to prioritized player
 
 ## SoftRes
 
-If you are using SR, you can export softres information using `Copy WeakAura Data`.
+If you are using [softres.it](https://softres.it/), you can export softres information using `Copy WeakAura Data`.
 
 Run `/rdk softres`, copy and paste your data in the edit box and click `Import and override`. This import window will display how many softres has been found, the last time you did an import and how many softres was imported.
 
